@@ -2,6 +2,7 @@
 name = "trit-vs-binary"
 version = "0.1.0"
 edition = "2021"
+rust-version = "1.101"
 description = "三进制 vs 二进制 · GPU 位并行筛选对比"
 publish = false
 
